@@ -419,6 +419,19 @@
     if (f) f.classList.remove("invalid");
   });
 
+  /* ---------- Kaart pas laden na klik (geen Google-cookies zonder toestemming) ---------- */
+  var mapBox = document.querySelector(".map-consent");
+  if (mapBox) {
+    mapBox.querySelector(".map-load").addEventListener("click", function () {
+      var frame = document.createElement("iframe");
+      frame.title = "Locatie van Instituut Neuville op Google Maps";
+      frame.src = mapBox.dataset.mapSrc;
+      frame.referrerPolicy = "no-referrer-when-downgrade";
+      frame.allowFullscreen = true;
+      mapBox.replaceWith(frame);
+    });
+  }
+
   /* ---------- Jaartal ---------- */
   document.getElementById("year").textContent = new Date().getFullYear();
 })();

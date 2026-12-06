@@ -12,9 +12,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="preload" as="image" href="img/behandeling-gelaat.jpg">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
   <script type="application/ld+json">
   {
@@ -483,6 +483,7 @@
             <button type="submit" class="btn btn-ghost send-wa" value="whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10h6M9 13.5h4"/></svg> WhatsApp</button>
             <button type="submit" class="btn btn-ghost send-sms" value="sms"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18.5h4"/></svg> Sms</button>
           </div>
+          <p class="form-privacy">Ik gebruik je gegevens enkel om je afspraak te regelen. Meer info in mijn <a href="privacy.html">privacyverklaring</a>.</p>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -525,10 +526,13 @@
         </div>
 
         <div class="map-wrap reveal">
-          <iframe
-            title="Locatie van Instituut Neuville op Google Maps"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2504.2301608040366!2d3.05889031811636!3d51.12266248030601!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c34d7f295043e7%3A0xb879bbb3ab8f99cd!2sInstituut%20Neuville!5e0!3m2!1snl!2sbe!4v1735397743128!5m2!1snl!2sbe"
-            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <div class="map-consent" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2504.2301608040366!2d3.05889031811636!3d51.12266248030601!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c34d7f295043e7%3A0xb879bbb3ab8f99cd!2sInstituut%20Neuville!5e0!3m2!1snl!2sbe!4v1735397743128!5m2!1snl!2sbe">
+            <span class="map-pin" aria-hidden="true"></span>
+            <strong>Eernegemsestraat 154, Aartrijke</strong>
+            <p>De kaart wordt geladen via Google Maps. Google kan daarbij cookies plaatsen en gegevens verwerken.</p>
+            <button type="button" class="btn btn-primary map-load">Toon de kaart</button>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Eernegemsestraat+154,+8211+Aartrijke" target="_blank" rel="noopener">of open in Google Maps</a>
+          </div>
         </div>
       </div>
     </section>
@@ -556,7 +560,7 @@
         </a>
       </div>
       <p class="copyright">© <span id="year">2026</span> Instituut Neuville · Beauty &amp; Relax</p>
-      <p class="company-info">Instituut Neuville · Eernegemsestraat 154, 8211 Aartrijke · btw BE 0795.263.408</p>
+      <p class="company-info">Instituut Neuville · Eernegemsestraat 154, 8211 Aartrijke · Ondernemingsnummer (btw) BE 0795.263.408 · <a href="privacy.html">Privacyverklaring</a></p>
     </div>
   </footer>
 

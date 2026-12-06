@@ -140,6 +140,19 @@ strong { font-weight: 500; }
 .dp-foot button { border: 0; background: none; font-size: .88rem; color: var(--rose-600); padding: 6px 4px; }
 .dp-foot button:hover { text-decoration: underline; }
 
+/* Kaart pas laden na toestemming */
+.map-consent {
+  height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  text-align: center; padding: 28px; background: linear-gradient(135deg, var(--blush-100), var(--blush-200));
+}
+.map-consent strong { font-family: var(--font-serif); font-size: 1.4rem; font-weight: 400; }
+.map-consent p { margin: 0; max-width: 30em; font-size: .88rem; color: var(--ink-soft); }
+.map-consent .btn { margin-top: 6px; }
+.map-link { font-size: .88rem; color: var(--rose-600); }
+.map-pin { width: 34px; height: 34px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--rose-500); margin-bottom: 8px; box-shadow: inset 0 0 0 10px var(--rose-500), inset 0 0 0 14px #fff; }
+.form-privacy { margin: 0; font-size: .8rem; color: var(--ink-soft); text-align: center; }
+.form-privacy a, .company-info a { color: inherit; }
+
 /* Bel-kaart */
 .call-card {
   max-width: 100%;
@@ -618,4 +631,22 @@ strong { font-weight: 500; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
+}
+
+/* ---------- Privacypagina ---------- */
+.legal { padding: calc(var(--header-h) + clamp(40px, 6vw, 72px)) 0 clamp(64px, 8vw, 100px); background: var(--white); }
+.legal-inner { max-width: 760px; }
+.legal h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 400; margin-bottom: .2em; }
+.legal h1 em { font-family: var(--font-script); font-style: normal; font-size: 1.25em; color: var(--rose-500); }
+.legal-updated { font-size: .85rem; color: var(--sage-600); margin-bottom: 2rem; }
+.legal h2 { font-size: 1.45rem; margin: 2.2rem 0 .6rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.legal p, .legal li { color: var(--ink-soft); }
+.legal ul { list-style: disc; padding-left: 1.3rem; margin: 0 0 1em; display: grid; gap: .3rem; }
+.legal a:not(.btn) { color: var(--rose-600); }
+.legal-cta { margin-top: 2rem; }
+.legal-back { padding: .65em 1.2em; font-size: .88rem; }
+.legal-page .site-footer { padding-bottom: 56px; }
+@media (max-width: 600px) {
+  .legal-back { font-size: 0; padding: .7em .9em; }
+  .legal-back::before { content: "← Terug"; font-size: .85rem; }
 }
